@@ -1,0 +1,1 @@
+[Link de acceso a las grabaciones de las reuniones](https://uniandes-my.sharepoint.com/:f:/g/personal/m_olaya11_uniandes_edu_co/Em3WeZ6Zj8NGvrSQzAxWoD4B9xWHgDmKkB2drtbM5zZQjA?e=g8vlyT)
