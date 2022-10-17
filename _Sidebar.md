@@ -1,15 +1,8 @@
-[Inception](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Inception)<br/>
-
-***
-
 **Sprints**
-
-[Sprint #1](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Spring-%231)
-
-
-[Sprint #2](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%232)
-
-[Sprint #3](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%233)
+[Inception](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Inception)<br/>
+[Sprint #1](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Spring-%231)<br/>
+[Sprint #2](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%232)<br/>
+[Sprint #3](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%233)<br/>
 
 ***
 
