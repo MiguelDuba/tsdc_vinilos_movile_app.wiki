@@ -5,4 +5,5 @@ Sprints
 * [Sprint #3](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%233)
 
 [Reuniones](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Reuniones)
+
 [Reglas equipo](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Reglas-de-trabajo)
