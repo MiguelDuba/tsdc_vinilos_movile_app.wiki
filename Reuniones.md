@@ -1,1 +1,2 @@
 [Link de acceso a las grabaciones de las reuniones](https://uniandes-my.sharepoint.com/:f:/g/personal/m_olaya11_uniandes_edu_co/Em3WeZ6Zj8NGvrSQzAxWoD4B9xWHgDmKkB2drtbM5zZQjA?e=g8vlyT)
+[Link para conectarse a las reuniones por team](https://teams.microsoft.com/l/meetup-join/19%3a7d36424e135f41098796546baf7e8378%40thread.tacv2/1665972780423?context=%7b%22Tid%22%3a%22fabd047c-ff48-492a-8bbb-8f98b9fb9cca%22%2c%22Oid%22%3a%22ae169c59-d70f-4883-a726-9c3ac9f3aa17%22%7d)
