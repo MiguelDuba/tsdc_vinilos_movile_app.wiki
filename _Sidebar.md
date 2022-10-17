@@ -1,4 +1,4 @@
-**Sprints** <br/>
+**Sprints** <br/><br/>
 [Inception](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Inception)<br/>
 [Sprint #1](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Spring-%231)<br/>
 [Sprint #2](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/wiki/Sprint-%232)<br/>
