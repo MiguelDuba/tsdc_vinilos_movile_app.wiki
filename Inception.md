@@ -1,4 +1,4 @@
-Resources:
+**Resources:**
 
 [Backlog](https://github.com/users/MiguelDuba/projects/1/views/1)
 
