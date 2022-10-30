@@ -4,8 +4,8 @@ Ramas
 |------------------------|--------------|
 |main| rama permanente de producción|
 |develop| rama permanente para integrar los desarrollos|
-|release/| rama temporal de pre-producción|
-|feature/| rama temporal de desarrollo de funcionalidades|
+|release/version| rama temporal de pre-producción|
+|feature/nombre-funcionalidad| rama temporal de desarrollo de funcionalidades|
 
 Acuerdos
 
