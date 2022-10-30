@@ -2,10 +2,10 @@ Ramas
 
 | Nombre rama          | Propósito      |
 |------------------------|--------------|
-|Main| rama permanente de producción|
-|Release| rama temporal de pre-producción|
-|Develop| rama permanente para integrar los desarrollos|
-|HU<<número historia>><<número de la tarea jira>>| rama temporal de desarrollo de funcionalidades|
+|main| rama permanente de producción|
+|develop| rama permanente para integrar los desarrollos|
+|release/| rama temporal de pre-producción|
+|feature/| rama temporal de desarrollo de funcionalidades|
 
 Acuerdos
 
