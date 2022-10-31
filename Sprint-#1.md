@@ -10,3 +10,5 @@
 
 ### Diagrama de paquetes
 
+<img width="1292" alt="MobilePackg" src="https://user-images.githubusercontent.com/98785714/199126851-85f00e2a-04ad-47c0-b552-a00ee444a867.png">
+
