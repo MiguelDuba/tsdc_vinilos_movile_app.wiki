@@ -6,6 +6,7 @@
 
 ### Diagrama de clases
 
+![class-diagramVinilosMobile](https://user-images.githubusercontent.com/98785714/199114780-9c454376-595c-4e83-a103-a8d1d2fb8ab7.png)
 
 ### Diagrama de paquetes
 
