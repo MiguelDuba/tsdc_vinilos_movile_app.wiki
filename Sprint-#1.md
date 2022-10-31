@@ -1,4 +1,11 @@
-### Diseño de arquitectura
+## Diseño de arquitectura
+
+### Diagrama de componentes
 
 <img width="811" alt="ModeloComponentes" src="https://user-images.githubusercontent.com/98785714/199107586-88db1687-8ada-42df-9718-7d1dd5807935.png">
+
+### Diagrama de clases
+
+
+### Diagrama de paquetes
 
