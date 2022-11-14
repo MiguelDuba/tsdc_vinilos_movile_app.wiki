@@ -1,4 +1,5 @@
 ## APK de avance Sprint 2
+[app-debug.apk.zip](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/files/9999831/app-debug.apk.zip)
 
 
 ## Diseño de Arquitectura
