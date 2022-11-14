@@ -1,3 +1,6 @@
+## Burndown chart
+<img width="673" alt="Burndown chart" src="https://user-images.githubusercontent.com/98785714/201578083-321b3b7f-4478-4735-9a44-7c94f807f550.png">
+
 ## Diseño de arquitectura
 
 ### Diagrama de componentes
