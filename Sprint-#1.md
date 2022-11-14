@@ -1,6 +1,8 @@
 ## Burndown chart
 <img width="673" alt="Burndown chart" src="https://user-images.githubusercontent.com/98785714/201578083-321b3b7f-4478-4735-9a44-7c94f807f550.png">
 
+El equipo tuvo algunas dificultades aplicando el patrón de arquitectura MVVM y olvidó generar desplegar la APK según lo solicitado en la primera entrega. Sin embargo, tomará acciones de mejora para mejorar la entrega del siguiente sprint. 
+
 ## Diseño de arquitectura
 
 ### Diagrama de componentes
