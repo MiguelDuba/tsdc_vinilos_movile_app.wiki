@@ -18,8 +18,12 @@
 * Crear álbum
 * Asociar canción a un álbum
 # Diagrama de Arquitectura
-## Diagrama de Contexto
-## Modelo de Datos
+### Diagrama de componentes
+<img width="811" alt="ModeloComponentes" src="https://user-images.githubusercontent.com/98785714/199107586-88db1687-8ada-42df-9718-7d1dd5807935.png">
+### Diagrama de clases
+![class-diagramVinilosMobile](https://user-images.githubusercontent.com/98785714/199114780-9c454376-595c-4e83-a103-a8d1d2fb8ab7.png)
+### Diagrama de paquetes
+<img width="1292" alt="MobilePackg" src="https://user-images.githubusercontent.com/98785714/199126851-85f00e2a-04ad-47c0-b552-a00ee444a867.png">
 ## Modelo GUI
 ![vinilos_app_flow](https://user-images.githubusercontent.com/99231350/198908611-09b16fd7-295b-4ced-9f52-c38b39879102.jpg)
 # Contexto de la estrategia de pruebas
