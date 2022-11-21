@@ -9,6 +9,20 @@ A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas l
 
 <img width="602" alt="Captura de Pantalla 2022-11-20 a la(s) 21 21 38" src="https://user-images.githubusercontent.com/98660161/202947514-43e17faa-9327-4469-aabf-f00f51280114.png">
 
+### Perfilamiento de la app
+Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de android studio, donde se muestra el desempeño de la CPU, memoria y energía al realizar cambio en actividades y fragmentos tanto de listado como de detalle
+
+<img width="1200" alt="Captura de Pantalla 2022-11-20 a la(s) 21 40 18" src="https://user-images.githubusercontent.com/98660161/202951716-8e3d3bbb-13f0-4cf3-8625-64988751e1c2.png">
+
+#### Detalle CPU
+<img width="927" alt="Captura de Pantalla 2022-11-20 a la(s) 21 40 56" src="https://user-images.githubusercontent.com/98660161/202951804-ce9baa72-c584-4c57-80be-9e6f64bcf462.png">
+
+### Detalle memoria
+<img width="775" alt="Captura de Pantalla 2022-11-20 a la(s) 21 41 55" src="https://user-images.githubusercontent.com/98660161/202951912-6489df7f-8829-468f-8980-96c89157d285.png">
+
+### Detalle energía
+<img width="1200" alt="Captura de Pantalla 2022-11-20 a la(s) 21 42 44" src="https://user-images.githubusercontent.com/98660161/202951999-337b4da1-667f-4c89-9156-d67c802b2aa5.png">
+
 ----------------------------------------
 ## Perfilamiento de la app
 <img width="1475" alt="image" src="https://user-images.githubusercontent.com/98785714/202951796-6372997e-1513-427a-8499-aca785a19bcd.png">
