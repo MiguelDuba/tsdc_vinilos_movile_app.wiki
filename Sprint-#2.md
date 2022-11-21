@@ -24,8 +24,6 @@ Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de andr
 <img width="1200" alt="Captura de Pantalla 2022-11-20 a la(s) 21 42 44" src="https://user-images.githubusercontent.com/98660161/202951999-337b4da1-667f-4c89-9156-d67c802b2aa5.png">
 
 ----------------------------------------
-## Perfilamiento de la app
-<img width="1475" alt="image" src="https://user-images.githubusercontent.com/98785714/202951796-6372997e-1513-427a-8499-aca785a19bcd.png">
 
 
 ## Diseño de Arquitectura
