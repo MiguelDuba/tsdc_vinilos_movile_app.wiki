@@ -25,7 +25,6 @@ Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de andr
 
 ----------------------------------------
 
-
 ## Diseño de Arquitectura
 ### Diagrama de componentes
 
@@ -38,3 +37,13 @@ Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de andr
 ### Diagrama de paquetes
 
 <img width="1292" alt="MobilePackg" src="https://user-images.githubusercontent.com/98785714/199126851-85f00e2a-04ad-47c0-b552-a00ee444a867.png">
+
+----------------------------------------
+## Lint e inspección de código
+
+A continuación se muestra el resultado de la inspección de código completa realizada con lint en android studio
+
+<img width="642" alt="Captura de Pantalla 2022-11-20 a la(s) 22 07 43" src="https://user-images.githubusercontent.com/98660161/202954869-0bfa97dd-bb75-487a-b8b3-9bc199cda67d.png">
+
+
+
