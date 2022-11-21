@@ -45,5 +45,8 @@ A continuación se muestra el resultado de la inspección de código completa re
 
 <img width="642" alt="Captura de Pantalla 2022-11-20 a la(s) 22 07 43" src="https://user-images.githubusercontent.com/98660161/202954869-0bfa97dd-bb75-487a-b8b3-9bc199cda67d.png">
 
+Se procede a eliminar los recursos no utilizados en la aplicación, donde destacan layouts, items en **strings.xml** y temas inutilizados en la app
+
+<img width="596" alt="Captura de Pantalla 2022-11-20 a la(s) 22 18 31" src="https://user-images.githubusercontent.com/98660161/202955859-456c8d63-ae71-4bda-9f19-e41d9ea84327.png">
 
 
