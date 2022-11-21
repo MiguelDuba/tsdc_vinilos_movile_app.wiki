@@ -90,7 +90,5 @@ Para realizar las pruebas se hará uso del emulador de Android para realizar las
 Para las pruebas hemos distribuido que:
 ## Pruebas manuales:
 * Dos tester se encargaran de realizar pruebas manuales sobre las funcionalidades de la aplicación, durante toda la iteración.
-## Pruebas unitarias:
-* Un tester para realizar las pruebas unitarias sobre cada una de las pantallas, durante toda la iteración. 
 ## Pruebas de API:
 * Un tester para realizar las pruebas sobre las API, durante toda la iteración 
