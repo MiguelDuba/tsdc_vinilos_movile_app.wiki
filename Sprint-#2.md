@@ -23,7 +23,26 @@ Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de andr
 ### Detalle energía
 <img width="1200" alt="Captura de Pantalla 2022-11-20 a la(s) 21 42 44" src="https://user-images.githubusercontent.com/98660161/202951999-337b4da1-667f-4c89-9156-d67c802b2aa5.png">
 
+
+
+
+
+
 ----------------------------------------
+## Lint e inspección de código
+
+A continuación se muestra el resultado de la inspección de código completa realizada con lint en android studio
+
+<img width="642" alt="Captura de Pantalla 2022-11-20 a la(s) 22 07 43" src="https://user-images.githubusercontent.com/98660161/202954869-0bfa97dd-bb75-487a-b8b3-9bc199cda67d.png">
+
+Se procede a eliminar los recursos no utilizados en la aplicación, donde destacan layouts, items en **strings.xml** y temas inutilizados en la app
+
+<img width="596" alt="Captura de Pantalla 2022-11-20 a la(s) 22 18 31" src="https://user-images.githubusercontent.com/98660161/202955859-456c8d63-ae71-4bda-9f19-e41d9ea84327.png">
+
+----------------------------------------
+
+
+
 
 ## Diseño de Arquitectura
 ### Diagrama de componentes
@@ -37,16 +56,5 @@ Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de andr
 ### Diagrama de paquetes
 
 <img width="1292" alt="MobilePackg" src="https://user-images.githubusercontent.com/98785714/199126851-85f00e2a-04ad-47c0-b552-a00ee444a867.png">
-
-----------------------------------------
-## Lint e inspección de código
-
-A continuación se muestra el resultado de la inspección de código completa realizada con lint en android studio
-
-<img width="642" alt="Captura de Pantalla 2022-11-20 a la(s) 22 07 43" src="https://user-images.githubusercontent.com/98660161/202954869-0bfa97dd-bb75-487a-b8b3-9bc199cda67d.png">
-
-Se procede a eliminar los recursos no utilizados en la aplicación, donde destacan layouts, items en **strings.xml** y temas inutilizados en la app
-
-<img width="596" alt="Captura de Pantalla 2022-11-20 a la(s) 22 18 31" src="https://user-images.githubusercontent.com/98660161/202955859-456c8d63-ae71-4bda-9f19-e41d9ea84327.png">
 
 
