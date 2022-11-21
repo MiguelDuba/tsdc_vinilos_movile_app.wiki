@@ -1,6 +1,10 @@
 ## APK de avance Sprint 2
 [app-debug.apk.zip](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/files/9999831/app-debug.apk.zip)
 
+## Resultado de la estrategia de pruebas
+A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
+
+<img width="875" alt="Captura de Pantalla 2022-11-20 a la(s) 20 59 50" src="https://user-images.githubusercontent.com/98660161/202944760-76567ac5-edb9-48ef-9c4a-46eb5e6a89f4.png">
 
 ## Diseño de Arquitectura
 ### Diagrama de componentes
