@@ -5,9 +5,9 @@
 ## Resultado de la estrategia de pruebas
 A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
 
-<img width="875" alt="Captura de Pantalla 2022-11-20 a la(s) 20 59 50" src="https://user-images.githubusercontent.com/98660161/202944760-76567ac5-edb9-48ef-9c4a-46eb5e6a89f4.png">
+<img width="848" alt="Captura de Pantalla 2022-11-20 a la(s) 21 22 14" src="https://user-images.githubusercontent.com/98660161/202947843-3dffdab4-0aae-478f-a4a9-175e8c0f3a84.png">
 
-<img width="715" alt="Captura de Pantalla 2022-11-20 a la(s) 21 00 50" src="https://user-images.githubusercontent.com/98660161/202944956-99cefec7-d1d8-4f35-b1f5-c2670c1f23d0.png">
+<img width="602" alt="Captura de Pantalla 2022-11-20 a la(s) 21 21 38" src="https://user-images.githubusercontent.com/98660161/202947514-43e17faa-9327-4469-aabf-f00f51280114.png">
 
 ----------------------------------------
 
