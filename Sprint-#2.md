@@ -1,3 +1,6 @@
+## Burndown chart
+<img width="865" alt="BurndownChart2" src="https://user-images.githubusercontent.com/98785714/204178102-b82c860f-68f2-4af4-b4c2-7ee9bef2fe94.png">
+
 ## APK de avance Sprint 2
 [app-debug.apk.zip](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/files/9999831/app-debug.apk.zip)
 
