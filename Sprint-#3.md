@@ -3,6 +3,7 @@
 
 ----------------------------------------
 ## Accesibilidad
+### Informe generado con el estado inicial
 ![Slide1](https://user-images.githubusercontent.com/98785714/205463239-6e9bf403-7b28-475a-a61e-42bdcc09f22a.jpg)
 ![Slide2](https://user-images.githubusercontent.com/98785714/205463243-3b013a00-fad3-458d-9300-ace2ea037952.jpg)
 
