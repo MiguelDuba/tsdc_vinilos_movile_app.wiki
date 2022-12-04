@@ -6,12 +6,13 @@
 ### Informe generado con el estado inicial
 ![Slide1](https://user-images.githubusercontent.com/98785714/205463239-6e9bf403-7b28-475a-a61e-42bdcc09f22a.jpg)
 
-
 ### Informe generado luego de los ajustes realizados
 
 - Se añadió el atributo contentDescription a cada uno de los elementos de la interfaz gráfica.
 - Se mejoró el contraste de color entre el texto y el fondo, así como entre las imágenes y el fondo.
+![Slide3](https://user-images.githubusercontent.com/98785714/205505793-8b2c7fd9-3a1e-412f-94d3-ab6aae1b96ba.jpg)
 
+Estas mejoras permiten a las personas con discapacidad visual, acceder con mayor facilidad al contenido de la aplicación.
 
 ## Resultado de la estrategia de pruebas
 ### Pruebas de exploración en Firebase
