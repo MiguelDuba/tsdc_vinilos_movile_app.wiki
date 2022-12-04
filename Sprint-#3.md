@@ -7,7 +7,7 @@
 ![Slide1](https://user-images.githubusercontent.com/98785714/205463239-6e9bf403-7b28-475a-a61e-42bdcc09f22a.jpg)
 ![Slide2](https://user-images.githubusercontent.com/98785714/205463243-3b013a00-fad3-458d-9300-ace2ea037952.jpg)
 
-## Informe generado luego de los ajustes realizados
+### Informe generado luego de los ajustes realizados
 
 - Se añadió el atributo contentDescription a cada uno de los elementos de la interfaz gráfica.
 - Se mejoró el contraste de color entre el texto y el fondo, así como entre las imágenes y el fondo.
