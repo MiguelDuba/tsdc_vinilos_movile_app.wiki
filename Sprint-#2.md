@@ -1,6 +1,8 @@
 ## Burndown chart
 <img width="865" alt="BurndownChart2" src="https://user-images.githubusercontent.com/98785714/204178102-b82c860f-68f2-4af4-b4c2-7ee9bef2fe94.png">
 
+Se evidencia una mejora significativa en la cantidad de puntos de historia de usuario desarrollados durante el segundo sprint. Esto demuestra las capacidades del equipo para organizar el tiempo disponible y priorizar las historias de mayor complejidad. Si se compara con el sprint 1, el equipo fue más eficiente.
+
 ## APK de avance Sprint 2
 [app-debug.apk.zip](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/files/9999831/app-debug.apk.zip)
 
