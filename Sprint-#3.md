@@ -5,7 +5,7 @@
 ## Accesibilidad
 ### Informe generado con el estado inicial
 ![Slide1](https://user-images.githubusercontent.com/98785714/205463239-6e9bf403-7b28-475a-a61e-42bdcc09f22a.jpg)
-![Slide2](https://user-images.githubusercontent.com/98785714/205463243-3b013a00-fad3-458d-9300-ace2ea037952.jpg)
+
 
 ### Informe generado luego de los ajustes realizados
 
@@ -14,7 +14,18 @@
 
 
 ## Resultado de la estrategia de pruebas
+### Pruebas de exploración en Firebase
 
+- Resultado Robo
+<img width="654" alt="Captura de pantalla 2022-12-04 a la(s) 11 55 09 a m" src="https://user-images.githubusercontent.com/98785714/205504545-7ae48500-e419-4851-be04-f0bb324f2a82.png">
+
+- Resultado video
+https://user-images.githubusercontent.com/98785714/205504293-4bd54742-8b30-4116-b941-993e498a194e.mp4
+- Resultado Rendimiento
+<img width="1193" alt="Captura de pantalla 2022-12-04 a la(s) 11 55 35 a m" src="https://user-images.githubusercontent.com/98785714/205504560-78e6bf86-a0c3-41aa-8897-f0f48bbf527e.png">
+<img width="1198" alt="Captura de pantalla 2022-12-04 a la(s) 11 56 03 a m" src="https://user-images.githubusercontent.com/98785714/205504591-17f088ba-36db-4048-8948-b7d23a1e104a.png">
+- Resultado Accesibilidad
+<img width="1196" alt="Captura de pantalla 2022-12-04 a la(s) 11 56 42 a m" src="https://user-images.githubusercontent.com/98785714/205504608-72a8f051-59b7-4f84-8a55-2e9c261a9e08.png">
 
 ### Perfilamiento de la app
 
