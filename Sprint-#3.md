@@ -65,7 +65,21 @@ Se muestra que el consumo de energía a lo largo de la interacción con la aplic
 ----------------------------------------
 ## Lint e inspección de código
 
-A continuación se muestra el resultado de la inspección de código completa realizada con lint en android studio
+A continuación se muestra el resultado de la inspección de código completa realizada con lint en android studio, donde se tienen en cuenta las *HU del Sprint 3*
+
+<img width="611" alt="Captura de pantalla 2022-12-04 a la(s) 19 19 43" src="https://user-images.githubusercontent.com/98660161/205524793-65951ccb-9adc-4010-8847-1f95e2c63069.png">
+
+Se procede a eliminar los recursos no utilizados en la aplicación, donde destacan layouts, items en **strings.xml** y colores inutilizados en la app
+
+<img width="468" alt="Captura de pantalla 2022-12-04 a la(s) 19 21 44" src="https://user-images.githubusercontent.com/98660161/205524902-1aa12dcc-4f39-4430-bee8-ec69581f7f29.png">
+
+A continuación se muestran problemas de optimización en el **NetworkServiceAdapter** ya que se crea la variable **item** dentro del ciclo, lo cual induce en un gasto de memoria al crear multiples veces la variable item.
+
+<img width="753" alt="Captura de Pantalla 2022-11-20 a la(s) 22 28 09" src="https://user-images.githubusercontent.com/98660161/202959850-5df09356-b9cd-4e35-98c2-526ec92f9ed6.png">
+
+Se extrae la variable item en las funciones **getAlbums()** **getArtists()** **getCollectors()** con el fin de crear una única variable en memoria para cambiar constantemente su valor en vez de crear una nueva variable en cada iteración
+
+<img width="754" alt="Captura de Pantalla 2022-11-20 a la(s) 22 34 58" src="https://user-images.githubusercontent.com/98660161/202960349-5e7c270b-80f0-4cd7-8bf9-756da2c3f92d.png">
 
 
 ----------------------------------------
