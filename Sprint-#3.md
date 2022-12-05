@@ -24,6 +24,7 @@ Estas mejoras permiten a las personas con discapacidad visual, acceder con mayor
 - Resultado video
 [Link del video](https://user-images.githubusercontent.com/98785714/205504293-4bd54742-8b30-4116-b941-993e498a194e.mp4)
 - Resultado Rendimiento
+
 Se evidencia que en el segundo 11, momento para el cual la TestBase estaba recorriendo el listado de Álbum, La aplicación llega a su máximo consumo de CPU superando el 10% de CPU. Posteriormente, este valor decrece precipitadamente debido a la implementación de corrutinas. En cambio, el consumo de memoria RAM se mantuvo con una tendencia creciente hasta el segundo 44. Momento en el que la aplicación retrocede al listado de artistas.
 
 <img width="1193" alt="Captura de pantalla 2022-12-04 a la(s) 11 55 35 a m" src="https://user-images.githubusercontent.com/98785714/205504560-78e6bf86-a0c3-41aa-8897-f0f48bbf527e.png">
