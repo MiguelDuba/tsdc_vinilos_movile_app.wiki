@@ -1,5 +1,5 @@
 ## APK de avance Sprint 3
-[app-debug.apk.zip](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/files/9999831/app-debug.apk.zip)
+[vinilos.apk](https://github.com/MiguelDuba/tsdc_vinilos_movile_app/releases/download/v0.0.3/vinilos.apk)
 
 ----------------------------------------
 ## Accesibilidad
