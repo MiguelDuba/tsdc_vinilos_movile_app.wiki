@@ -73,7 +73,8 @@ Se procede a eliminar los recursos no utilizados en la aplicación, donde destac
 
 <img width="468" alt="Captura de pantalla 2022-12-04 a la(s) 19 21 44" src="https://user-images.githubusercontent.com/98660161/205524902-1aa12dcc-4f39-4430-bee8-ec69581f7f29.png">
 
-Para esta iteración no se realizaron *Micro-optimizaciones* ya que se realizó una revisión del código en la cual se adoptaron buenas prácticas de optimización implementadas en la iteración 2
+Para esta iteración no se realizaron *Microoptimizaciones* ya que se realizó una revisión del código en la cual se adoptaron buenas prácticas de optimización implementadas en la iteración 2
+
 ----------------------------------------
 
 ## Diseño de Arquitectura
