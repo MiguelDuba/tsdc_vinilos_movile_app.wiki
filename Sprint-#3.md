@@ -50,7 +50,7 @@ Al comenzar a hacer clicks en los fragmentos de artista y coleccionista, aumenta
 <img width="739" alt="Captura de pantalla 2022-12-04 a la(s) 19 01 01" src="https://user-images.githubusercontent.com/98660161/205523969-7a9c745f-4ce9-40d8-a682-ac1713611a7d.png">
 
 #### Detalle energía
-Se muestra que el consumo de energía a lo largo de la interacción con la aplicación se comporta de forma constante.
+Se muestra que el consumo de energía a lo largo de la interacción con la aplicación se comporta de forma constante, y se puede evidenciar un *consumo mínimo de energía*.
 
 <img width="1154" alt="Captura de pantalla 2022-12-04 a la(s) 19 01 12" src="https://user-images.githubusercontent.com/98660161/205523979-297757fd-7dbd-48af-bc54-e2e3d18e88ae.png">
 
