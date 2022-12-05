@@ -29,6 +29,13 @@ Estas mejoras permiten a las personas con discapacidad visual, acceder con mayor
 - Resultado Accesibilidad
 <img width="1196" alt="Captura de pantalla 2022-12-04 a la(s) 11 56 42 a m" src="https://user-images.githubusercontent.com/98785714/205504608-72a8f051-59b7-4f84-8a55-2e9c261a9e08.png">
 
+## Resultado pruebas aleatorias
+Se usó un dispositivo Samsung J5 Prime
+<img width="1380" alt="Monkey" src="https://user-images.githubusercontent.com/98785714/205524765-ee8cf656-9c11-4fc1-8e9b-f56458b9b41f.png">
+
+Durante la prueba se evidencian las acciones del Monkey en la aplicación
+![Ramstein](https://user-images.githubusercontent.com/98785714/205524850-354d4e0a-154c-4df1-bfce-b559f0feb2a6.jpeg)
+
 ### Resultado pruebas E2E con Espresso
 A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
 
