@@ -42,6 +42,10 @@ Durante la prueba se evidencian las acciones del Monkey en la aplicación
 ### Resultado pruebas E2E con Espresso
 A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
 
+<img width="1032" alt="Captura de pantalla 2022-12-04 a la(s) 19 49 18" src="https://user-images.githubusercontent.com/98660161/205526692-a30678b8-b68e-4496-9f76-ceab9feeb252.png">
+
+<img width="597" alt="Captura de pantalla 2022-12-04 a la(s) 19 45 39" src="https://user-images.githubusercontent.com/98660161/205526605-8701f109-0ec3-466a-af2e-afbf4306c6d2.png">
+
 ### Perfilamiento de la app
 Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de android studio, donde se muestra el desempeño de la CPU, memoria y energía al realizar cambio en actividades y fragmentos tanto de listado como de detalle, lo cual se puede observar en la zona superior de las imagenes en los eventos generados por el usuario
 
