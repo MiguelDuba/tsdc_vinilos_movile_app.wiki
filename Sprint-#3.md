@@ -34,7 +34,7 @@ Se usó un dispositivo Samsung J5 Prime
 <img width="1380" alt="Monkey" src="https://user-images.githubusercontent.com/98785714/205524765-ee8cf656-9c11-4fc1-8e9b-f56458b9b41f.png">
 
 Durante la prueba se evidencian las acciones del Monkey en la aplicación
-![Ramstein](https://user-images.githubusercontent.com/98785714/205524850-354d4e0a-154c-4df1-bfce-b559f0feb2a6.jpeg)
+![Slide1](https://user-images.githubusercontent.com/98785714/205525072-063623bb-a1b8-46e3-ba0f-b354e0174e85.jpg)
 
 ### Resultado pruebas E2E con Espresso
 A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
