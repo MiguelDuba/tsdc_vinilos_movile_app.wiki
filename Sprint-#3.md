@@ -29,17 +29,30 @@ Estas mejoras permiten a las personas con discapacidad visual, acceder con mayor
 - Resultado Accesibilidad
 <img width="1196" alt="Captura de pantalla 2022-12-04 a la(s) 11 56 42 a m" src="https://user-images.githubusercontent.com/98785714/205504608-72a8f051-59b7-4f84-8a55-2e9c261a9e08.png">
 
-### Perfilamiento de la app
+### Resultado pruebas E2E con Espresso
+A nivel de ui no se encuentran errores; ya que todas las pruebas son positivas la aplicación cumple en los tests de extremo a extremo donde se prueban las funcionalidades descritas en las HU, a continuación se muestra un reporte tomado de gradle:
 
+### Perfilamiento de la app
+Se muestra el perfilamiento de la app mediante la herramienta *Profiler* de android studio, donde se muestra el desempeño de la CPU, memoria y energía al realizar cambio en actividades y fragmentos tanto de listado como de detalle, lo cual se puede observar en la zona superior de las imagenes en los eventos generados por el usuario
+
+<img width="1200" alt="Captura de pantalla 2022-12-04 a la(s) 19 00 23" src="https://user-images.githubusercontent.com/98660161/205523931-7a14be5f-b5b9-44a0-8169-3b9c09c053f7.png">
 
 #### Detalle CPU
 
+Gracias al uso de fragmentos se puede observar que siempre que realizamos click en artistas, coleccionistas o album, el dispositivo libera la cpu para utilizarla en lo correspondiente al siguiente fragmento, por lo tanto se ve que no se va a cumulando en el tiempo.
 
-### Detalle memoria
+<img width="924" alt="Captura de pantalla 2022-12-04 a la(s) 19 00 42" src="https://user-images.githubusercontent.com/98660161/205523958-8ff07e8c-c33c-4ef0-8329-5d9f3a052099.png">
 
+#### Detalle memoria
 
-### Detalle energía
+Al comenzar a hacer clicks en los fragmentos de artista y coleccionista, aumenta la memoria del dispositivo, en el cual se llega a un pico de *102.7 MB*, donde el *código, native y Java* son las partes que más consumen en la app.
 
+<img width="739" alt="Captura de pantalla 2022-12-04 a la(s) 19 01 01" src="https://user-images.githubusercontent.com/98660161/205523969-7a9c745f-4ce9-40d8-a682-ac1713611a7d.png">
+
+#### Detalle energía
+Se muestra que el consumo de energía a lo largo de la interacción con la aplicación se comporta de forma constante.
+
+<img width="1154" alt="Captura de pantalla 2022-12-04 a la(s) 19 01 12" src="https://user-images.githubusercontent.com/98660161/205523979-297757fd-7dbd-48af-bc54-e2e3d18e88ae.png">
 
 
 ----------------------------------------
